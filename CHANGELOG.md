@@ -4,10 +4,13 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
-## [0.1.2] - 2027-01-01
+## [0.1.2] - 2026-12-31
 
 ### Changed
 - The package `homepage` is now <https://pass.nullbrand.dev/>.
+
+### Security
+- Desktop app: Electron 44.9.0 → 45.8.2. Build tooling: electron-builder 26.18.0, TypeScript 7.1.2, and updated `cross-spawn`, `js-yaml` and `tar` to clear the high and critical `npm audit` findings in `desktop/`.
 
 ## [0.1.1] - 2026-10-22
 
