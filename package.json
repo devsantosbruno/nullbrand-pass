@@ -1,6 +1,6 @@
 {
   "name": "nullbrand-pass",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "100% local, offline password manager with an encrypted vault file (early release, not independently audited).",
   "type": "module",
   "bin": {
@@ -53,7 +53,7 @@
     "type": "git",
     "url": "git+https://github.com/devsantosbruno/nullbrand-pass.git"
   },
-  "homepage": "https://github.com/devsantosbruno/nullbrand-pass#readme",
+  "homepage": "https://pass.nullbrand.dev/",
   "bugs": {
     "url": "https://github.com/devsantosbruno/nullbrand-pass/issues"
   }
