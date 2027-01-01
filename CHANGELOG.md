@@ -4,6 +4,11 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.2] - 2027-01-01
+
+### Changed
+- The package `homepage` is now <https://pass.nullbrand.dev/>.
+
 ## [0.1.1] - 2026-10-22
 
 ### Added
